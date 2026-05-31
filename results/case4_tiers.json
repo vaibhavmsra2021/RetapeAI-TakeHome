@@ -1,0 +1,77 @@
+{
+  "feasible": true,
+  "pay_shape_used": "staircase",
+  "schedule": [
+    {
+      "date": "2026-01-31",
+      "creditor_payment_cents": 2500,
+      "program_fee_cents": 7000,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-02-28",
+      "creditor_payment_cents": 2500,
+      "program_fee_cents": 7000,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-03-31",
+      "creditor_payment_cents": 2500,
+      "program_fee_cents": 7000,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-04-30",
+      "creditor_payment_cents": 8750,
+      "program_fee_cents": 750,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-05-31",
+      "creditor_payment_cents": 8750,
+      "program_fee_cents": 750,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-06-30",
+      "creditor_payment_cents": 8750,
+      "program_fee_cents": 750,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-07-31",
+      "creditor_payment_cents": 8750,
+      "program_fee_cents": 750,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-08-31",
+      "creditor_payment_cents": 8750,
+      "program_fee_cents": 750,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-09-30",
+      "creditor_payment_cents": 8750,
+      "program_fee_cents": 750,
+      "bank_fee_cents": 500,
+      "balance_cents": 0
+    },
+    {
+      "date": "2026-10-31",
+      "creditor_payment_cents": 0,
+      "program_fee_cents": 4500,
+      "bank_fee_cents": 0,
+      "balance_cents": 5500
+    }
+  ],
+  "additional_funds": null
+}
